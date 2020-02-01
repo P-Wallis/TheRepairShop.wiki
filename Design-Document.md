@@ -36,7 +36,7 @@
   * Ex. Guitar with Case: Carpenter (5 secs) + Painter (2 secs) + 2 stations buffer (10 secs) = 17 secs
 
 
-##Game States
+## Game States
 * Start
   * Level 1
     * 3 Repair Stations, 1 step repairs, 3 minute time limit
