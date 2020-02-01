@@ -12,15 +12,23 @@
 * background mess
 
 ## Sound
-### General
-* carpentering
-* hammering
-* electric
-* bell
-* finished
-* item pickup
-* "workshop" sound
-### Humanoid
+### loops
+* AnvilHammering : Metallic Hammering sound
+* Footsteps : soft hammering sound, intended to be used as footsteps loop
+* Painting : brush sound
+* Sawing : circular saw
+* Welding : electro welder
+
+### One shot
+* AnvilHammeringOnce
+* Fail : When something went wrong
+* GameStart : played once when the game starts
+* ItemPickup
+* ItemPutdown
+* NewTask : when player got a new stuff to be repaired
+* 
+
+### Humanoid (Not working on right now)
 * work done
 * work received
 * work unsatisfied
