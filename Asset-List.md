@@ -21,12 +21,12 @@
 
 ### One shot
 * AnvilHammeringOnce
-* Fail : When something went wrong
+* Fail : when something went wrong
 * GameStart : played once when the game starts
 * ItemPickup
 * ItemPutdown
 * NewTask : when player got a new stuff to be repaired
-* 
+* ScoreGain : success doing something
 
 ### Humanoid (Not working on right now)
 * work done
