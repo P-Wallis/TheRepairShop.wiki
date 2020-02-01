@@ -34,3 +34,20 @@
   * Ex. Cuckoo Clock (2 stations) : Mechanical (5 secs) + carpenter (5 secs) + 2 stations buffer (10 secs) = 20 secs
   * Ex. Guitar: Carpenter (5 secs) + 1 station buffer (5 secs) = 10 secs
   * Ex. Guitar with Case: Carpenter (5 secs) + Painter (2 secs) + 2 stations buffer (10 secs) = 17 secs
+
+
+##Game States
+* Start
+  * Level 1
+    * 3 Repair Stations, 1 step repairs, 3 minute time limit
+  * Levels Progression
+    * Each new level will have either a new station or more complex repairs
+      * Ex. Lvl 2 = 3 Stations, 1 & 2 step repairs, 3 min
+      * Ex. Lvl 3 = 4 Stations, 1 & 2 step repairs, 3.5 mins
+      * Ex. Lvl 4 = 4 Stations, 1 - 3 step repairs, 4 mins
+      * Ex. Lvl 5 = 5 Stations, 1 - 3 step repairs, 4.5 mins
+      * Ex. Lvl 6 = 6 Stations, 1 - 4 step repairs, 5 mins
+      * Ex. Lvl 7 = 6 Stations, 1 - 5 step repairs, 6 mins
+      * Must get above 2 star average to advance to the next level
+* End
+  * Player is given an average of their reputation from each level as their score
