@@ -28,6 +28,8 @@
 * NewTask : when player got a new stuff to be repaired
 * ScoreGain : success doing something
 * Alert : When an expert finishes the job
+* Riser : expert is getting annoyed
+* Anger : expert's anger bursts out
 
 ### Humanoid (Not working on right now)
 * work done
