@@ -21,5 +21,5 @@
   * A customer ticket will pop up from the bottom of the screen and a progress bar will appear in the ticket.
   * The customer will be “back in the shop” when their progress bar completes.
   * If the item is in the “Out” queue then the order is complete, the player is rewarded with 5 stars of reputation and the ticket will go away.
-  * Else, a failure sound plays so the player knows that their reward has decreased,  and a new progress bar appears in the customer ticket.
-  * This
+  * Else, a failure sound plays so the player knows that their reward has decreased, one star is deducted from the repair reward and a new progress bar appears in the customer ticket.
+  * This can be repeated up to 4 more times, meaning the lowest reward a player can get from completing a repair is 1 star.
