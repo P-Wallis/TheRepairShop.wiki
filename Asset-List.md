@@ -32,7 +32,7 @@
 * Alert : When an expert finishes the job
 * Riser : expert is getting annoyed
 * Anger : expert's anger bursts out
-
+* Bell1 to Bell5 : Bell, ascending order
 ### Humanoid (Not working on right now)
 * work done
 * work received
