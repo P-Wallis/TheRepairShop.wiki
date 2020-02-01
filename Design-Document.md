@@ -23,3 +23,14 @@
   * If the item is in the “Out” queue then the order is complete, the player is rewarded with 5 stars of reputation and the ticket will go away.
   * Else, a failure sound plays so the player knows that their reward has decreased, one star is deducted from the repair reward and a new progress bar appears in the customer ticket.
   * This can be repeated up to 4 more times, meaning the lowest reward a player can get from completing a repair is 1 star.
+
+## Items
+* Each item needs a specific repair done to it.
+  * Ex. A watch will only need to go to mechanical, but a cuckoo clock will need to go to mechanical and carpenter.
+  * Ex. A guitar only needs to go to carpenter, but a Guitar with a case needs to go to carpenter and painter.
+  * Ex. TV only electrical
+* The customers total progress bar is based on how many repairs are required, how long each repair takes and a buffer time which is based on how many stations the repair has to visit.
+  * Ex. Watch Progress Bar (1 station): Mechanical (5 secs) + 1 station buffer (5 secs) = 10 secs
+  * Ex. Cuckoo Clock (2 stations) : Mechanical (5 secs) + carpenter (5 secs) + 2 stations buffer (10 secs) = 20 secs
+  * Ex. Guitar: Carpenter (5 secs) + 1 station buffer (5 secs) = 10 secs
+  * Ex. Guitar with Case: Carpenter (5 secs) + Painter (2 secs) + 2 stations buffer (10 secs) = 17 secs
