@@ -27,6 +27,7 @@
 * ItemPutdown
 * NewTask : when player got a new stuff to be repaired
 * ScoreGain : success doing something
+* Alert : When an expert finishes the job
 
 ### Humanoid (Not working on right now)
 * work done
