@@ -5,7 +5,7 @@
 * Then the item is brought to the station for it to be repaired.
 * A progress bar appears above the station.
 * An icon appears to indicate to the player that the repair is completed.
-* Player then picks up the item and brings it to the "Out" window.
+* -Player then picks up the item and brings it to the "Out" window.-
 * Some items will need multiple things fixed, which means that they will need to go to multiple stations before the repair is complete.
 
 ## NPCs
