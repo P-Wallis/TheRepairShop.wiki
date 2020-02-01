@@ -7,3 +7,12 @@
 * An icon appears to indicate to the player that the repair is completed.
 * Player then picks up the item and brings it to the "Out" window.
 * Some items will need multiple things fixed, which means that they will need to go to multiple stations before the repair is complete.
+
+## NPCs
+* Repair Experts
+* * Stay at their repair stations.
+* * Accepts item from player, if they are not already busy.
+* * Alerts player when they are done.
+* * New timer starts.
+* * Player must take item from them before the timer expires.
+* * If they do not, the expert will get upset with the player and will yell at them.
